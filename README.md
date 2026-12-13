@@ -1,7 +1,5 @@
 # Hi there! 👋 I'm Abdelrahman Ahmed
 
-![Profile Picture](https://media.licdn.com/dms/image/D5612AQGf0HoyDWTsDg/article-cover_image-shrink_720_1280/0/1679330530223?e=2147483647&v=beta&t=JDIG3B6UaO0plzVh-wQcEm1nbPLsaTA423LBp4ZXZl0)
-
 ## 🚀 About Me
 
 Full-stack software engineer with a Bachelor's degree in Computers and Artificial Intelligence from Cairo University, specializing in Information Technology. I build end-to-end web applications with **C# / ASP.NET Core Web API** and **SQL Server** on the backend, paired with **Next.js**, **React**, and **TypeScript** on the frontend, and I also teach programming and web development.
